@@ -1,0 +1,8 @@
+# SmartStock AI contributor guide
+
+- `frontend/src/main.jsx` owns the app shell, navigation, session state, and API calls. `visuals.jsx` renders dashboard components; `pages.jsx` renders the module views; `dialogs.jsx` houses transaction forms. Keep writes behind the REST API and leave the demo read-only.
+- `frontend/src/data.js` contains shared presentation and reporting helpers. `ml_models/forecast.mjs` implements the app's forecasting candidates; `ml_models/benchmark.py` independently evaluates the same candidate methods on a held-out dataset. Clearly distinguish synthetic and real data.
+- `netlify/functions/inventory.mts` is the workspace-scoped REST entry point. `netlify/functions/inventory-alerts.mts` is the daily background job, and `backend/alerts.ts` records alert transitions. Always derive workspace role from the server-side membership rather than the browser payload; do not expose costs or other users' sales to employees.
+- `db/schema.ts` is the Drizzle schema. Generate named migrations with `npx drizzle-kit generate --name <snake_case_name>` and keep the generated SQL and snapshots in `netlify/database/migrations/`. Do not run migrations directly against production.
+- Track stock by batch, store money as integer paise, and use date-only strings for Indian business dates. Keep sale creation, order receipt, and stock changes transactional. Preserve archived products and revoked users for audit history.
+- Use the existing shared styles and components, labeled controls, responsive layout, and sample-data indicators. Use `README.md` for setup and `documentation/` for forecasting details and artifacts.

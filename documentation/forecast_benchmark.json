@@ -1,0 +1,81 @@
+{
+  "source": "Synthetic sample sales; not live retail data",
+  "holdout_days": 14,
+  "sku_count": 12,
+  "mean_sku_mae": 2.0,
+  "mean_sku_weekly_baseline_mae": 2.0,
+  "results": [
+    {
+      "sku": "APL-011",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 1.571,
+      "weekly_baseline_mae": 1.571
+    },
+    {
+      "sku": "BEV-008",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 1.5,
+      "weekly_baseline_mae": 1.5
+    },
+    {
+      "sku": "BRD-003",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 2.714,
+      "weekly_baseline_mae": 2.714
+    },
+    {
+      "sku": "BSC-007",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 3.143,
+      "weekly_baseline_mae": 3.143
+    },
+    {
+      "sku": "EGG-009",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 2.0,
+      "weekly_baseline_mae": 2.0
+    },
+    {
+      "sku": "HOM-012",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 1.071,
+      "weekly_baseline_mae": 1.071
+    },
+    {
+      "sku": "MLK-001",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 3.143,
+      "weekly_baseline_mae": 3.143
+    },
+    {
+      "sku": "OIL-005",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 2.357,
+      "weekly_baseline_mae": 2.357
+    },
+    {
+      "sku": "PNR-006",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 1.429,
+      "weekly_baseline_mae": 1.429
+    },
+    {
+      "sku": "RCE-002",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 1.286,
+      "weekly_baseline_mae": 1.286
+    },
+    {
+      "sku": "SLT-010",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 1.071,
+      "weekly_baseline_mae": 1.071
+    },
+    {
+      "sku": "TEA-004",
+      "model": "Weekly seasonal baseline",
+      "holdout_mae": 2.714,
+      "weekly_baseline_mae": 2.714
+    }
+  ]
+}
